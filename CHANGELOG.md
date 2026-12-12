@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.2](https://github.com/unfunco/powerslog/compare/v0.2.1...v0.2.2) (2026-12-12)
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#26](https://github.com/unfunco/powerslog/issues/26)) ([12025fe](https://github.com/unfunco/powerslog/commit/12025fecf537b5ee84a1a8376e7e6b8a7e9d5d44))
+
+
+### 🧹 Miscellaneous
+
+* Standardise changelog emoji sections ([#24](https://github.com/unfunco/powerslog/issues/24)) ([1456f06](https://github.com/unfunco/powerslog/commit/1456f068adc0e84186ea489e1651ae79a5ccdfb8))
+
 ## [0.2.1](https://github.com/unfunco/powerslog/compare/v0.2.0...v0.2.1) (2026-11-10)
 
 
